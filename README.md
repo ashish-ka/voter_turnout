@@ -2,9 +2,10 @@
 
 Interactive Streamlit app analyzing 2014–2024 Indian voter turnout with Plotly visuals.
 
+The Dashboard is hosted at https://voterturnout-gov.streamlit.app/
+
 ## Requirements
-- Python 3.11+
-- pip (ships with Python)
+- Python 3.11+ & pip (ships with Python)
 
 ## Setup
 **macOS / Linux**
